@@ -49,7 +49,7 @@ Så här är artiklarna som indexerats i Libris fördelade efter huvudsakligt sp
 
 ### Samefolket in translation
 
-The following is a translation of the first article of the trial issue published by _Samefolket_ in November 1918. Translation draft by Gemma3:12b, corrected by me. Read more automatically translated articles from Samefolket's early years here: [link to folder](https://github.com/johannes-widegren/johannes-widegren.github.io/tree/689bb57c65f0b9c44527188170189c59dd45ba10/Samefolket%20English%20translation)
+The following is a translation of the first article of the trial issue published by _Samefolket_ in November 1918. Translation draft by Gemma3:12b, corrected by me. Read more automatically translated articles from Samefolket's early years here: [English translations of Samefolket](https://github.com/johannes-widegren/johannes-widegren.github.io/tree/689bb57c65f0b9c44527188170189c59dd45ba10/Samefolket%20English%20translation)
 
 > _"The Sámi People’s Own Newspaper now steps forward with courage and confidence in the work that the future may give it. The Sámi People’s Own knows and understands very well the difficulties it faces in entering uncharted territory; but The Sámi People’s Own can no longer tolerate or even endure simply standing still with its arms crossed, waiting and waiting for better times; therefore, it must now go forth to its task, even if it concerns life itself._
 
